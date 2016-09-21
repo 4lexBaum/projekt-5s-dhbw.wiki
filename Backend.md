@@ -1,3 +1,7 @@
-# Wiki Entry for Backend
+## Owners
+- Daniel
+- Philip
 
-Authors: Daniel Wehner and Philip Riecks
+## Technology
+- [Node.js](https://nodejs.org/)
+- [Express.js](https://expressjs.com/)
