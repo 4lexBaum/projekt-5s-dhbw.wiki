@@ -1,1 +1,3 @@
-# Wiki Entry for Database implementation
+# Wiki Entry for database implementation
+
+Author: Philip Riecks
