@@ -1,3 +1,6 @@
-# Wiki Entry for database implementation
+## Owners
+- Philip
 
-Author: Philip Riecks
+
+## Technology
+- [MongoDB](www.mongodb.org)
