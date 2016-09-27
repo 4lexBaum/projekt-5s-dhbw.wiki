@@ -4,4 +4,4 @@
 
 ## Technology
 - [React.js](https://facebook.github.io/react/)
-- [Bootstrap](https://react-bootstrap.github.io/introduction.html)
+- [Bootstrap with React](https://react-bootstrap.github.io/introduction.html)
